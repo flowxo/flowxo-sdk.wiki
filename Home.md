@@ -1,1 +1,1 @@
-Welcome to the Flow XO SDK wiki!  Please choose from the links on the right to navigate.
+Welcome to the Flow XO SDK wiki!  Please choose a page from the menu.
