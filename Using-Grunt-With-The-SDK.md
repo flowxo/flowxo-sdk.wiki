@@ -4,7 +4,7 @@ In the root of the service's directory, type `grunt [taskname]`.  Here are the t
 
 1. `grunt` - this will run the default grunt task which is to beautify your code and lint it.
 2. `grunt init` - this installs the Flow XO SDK dependencies
-3. `grunt auth` - this launches a browser window so that you can authenticate with your external API. Your credentials will then be written to credentials.json, so that the next task will work.
+3. `grunt auth` - this launches a browser window so that you can authenticate with your external API. Your credentials will then be written to `credentials.json`, so that the next task will work.
 4. `grunt run`  - this allows you to choose a method to test. It will use your `credentials.json` to run your methods against your service's real API.
 5. `grunt run --record` - used to run a sequence of methods and write to a `runs.json` file for replay.
 6. `grunt run --replay` - used to replay a sequence of methods from the `runs.json` file.
