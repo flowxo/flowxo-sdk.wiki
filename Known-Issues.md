@@ -1,2 +1,0 @@
-- **Field Dependencies**: Only `select` type fields may have dependencies, however the SDK does not throw an error if other field types (such as `text`) are set up with dependencies.
-- **Error Handling**: Currently, when a method returns a retryable error (a standard JS `Error` object), the SDK prints the error message out to screen.  However, when the method is run for real by Flow XO, a generic error message would be used.  The SDK should show this generic message rather than the error's own message property.
